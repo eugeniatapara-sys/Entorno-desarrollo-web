@@ -1,0 +1,21 @@
+/* Enlace normal (no visitado) */
+a:link {
+    color: red;
+    text-decoration: none;
+}
+
+/* Enlace ya visitado */
+a:visited {
+    color: green;
+}
+
+/* Cuando pasas el mouse encima */
+a:hover {
+    color: hotpink;
+    text-decoration: underline;
+}
+
+/* Cuando haces clic sobre él */
+a:active {
+    color: yellowgreen;
+}
